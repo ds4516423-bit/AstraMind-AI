@@ -1,0 +1,308 @@
+/* =========================================================
+   AstraMind AI - Premium Neon CSS
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700;900&display=swap');
+
+#MainMenu, footer { visibility: hidden; }
+header { background: transparent !important; }
+
+/* 🎯 Sidebar collapse icon (>>) white */
+[data-testid="collapsedControl"], 
+[data-testid="stSidebarCollapsedControl"],
+button[kind="header"],
+[data-testid="stHeader"] button {
+    color: #ffffff !important;
+    background-color: transparent !important;
+    z-index: 999999 !important;
+    display: block !important;
+}
+[data-testid="collapsedControl"] svg,
+[data-testid="stSidebarCollapsedControl"] svg,
+button[kind="header"] svg,
+[data-testid="stHeader"] svg,
+[data-testid="collapsedControl"] path,
+[data-testid="stSidebarCollapsedControl"] path {
+    fill: #ffffff !important;
+    stroke: #ffffff !important;
+}
+
+/* App background */
+.stApp {
+    background: #050814;
+    color: #e2e8f0;
+    font-family: 'Inter', sans-serif;
+}
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 150px; 
+    max-width: 100%;
+    padding-left: 1rem; 
+    padding-right: 1rem;
+}
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0a0f1f 0%, #050814 100%);
+    border-right: 1px solid #1e293b;
+}
+[data-testid="stSidebar"] h1 { color: #60a5fa; font-family: 'Orbitron', sans-serif; }
+
+h1, h2, h3 { color: #f8fafc; font-family: 'Orbitron', sans-serif; }
+p, label, span { color: #cbd5e1; }
+
+/* =========================================================
+   🎯 System Status Card (Desktop)
+   ========================================================= */
+.status-card {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.08), rgba(5, 150, 105, 0.03));
+    border: 1px solid #10b981;
+    border-radius: 18px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.15);
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.status-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.status-dot {
+    background: #10b981;
+    height: 22px;
+    width: 22px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #10b981, 0 0 40px rgba(16, 185, 129, 0.5);
+    flex-shrink: 0;
+}
+
+.status-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.status-title {
+    margin: 0;
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.status-subtitle {
+    margin: 0;
+    color: #6ee7b7;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.status-right {
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.status-label {
+    margin: 0 0 8px 0;
+    color: #8b92a5;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.status-model {
+    margin: 0;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   🎯 Dataframes (Dark Theme)
+   ========================================================= */
+[data-testid="stDataFrame"] { 
+    background-color: #111424 !important; 
+    border-radius: 10px; 
+    border: 1px solid #3b82f6 !important; 
+}
+[data-testid="stDataFrame"] div[role="columnheader"] { 
+    background-color: #0a0f1f !important; 
+    color: #60a5fa !important; 
+    font-weight: bold; 
+}
+[data-testid="stDataFrame"] div[role="gridcell"] { 
+    background-color: #111424 !important; 
+    color: #e2e8f0 !important; 
+    border-bottom: 1px solid #1e2235 !important; 
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] { 
+    gap: 20px; 
+    background-color: transparent; 
+    border-bottom: 1px solid #1e2235 !important; 
+}
+.stTabs [data-baseweb="tab"] { 
+    height: 50px; 
+    white-space: pre-wrap; 
+    background-color: transparent !important; 
+    color: #94a3b8 !important; 
+}
+.stTabs [aria-selected="true"] { 
+    color: #60a5fa !important; 
+    border-bottom: 3px solid #3b82f6 !important; 
+}
+.stTabs [data-baseweb="tab-highlight"] { 
+    background-color: transparent !important; 
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(90deg, #1e3a8a, #3b82f6) !important;
+    color: white !important;
+    border-radius: 15px !important;
+    border: 1px solid #60a5fa !important;
+    padding: 12px !important;
+    font-weight: 600 !important;
+    width: 100%;
+    font-size: 16px !important;
+}
+
+/* Chat Messages */
+[data-testid="stChatMessage"] {
+    background-color: transparent !important;
+    border: none !important;
+    padding: 10px 0 !important;
+    margin-bottom: 20px !important;
+}
+[data-testid="stChatMessage"] .stMarkdown {
+    background-color: #111424 !important;
+    padding: 20px !important;
+    border-radius: 15px !important;
+    border: 1px solid #1e2235 !important;
+    color: #e2e8f0 !important;
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+}
+
+/* 🎯 Native Chat Input */
+[data-testid="stChatInput"] {
+    background-color: #ffffff !important;
+    border: 1px solid #5c3cff !important;
+    border-radius: 30px !important;
+    box-shadow: 0 4px 15px rgba(92, 60, 255, 0.2) !important;
+    position: fixed !important;
+    bottom: 60px !important; 
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 90% !important; 
+    max-width: 800px !important; 
+    z-index: 9999 !important;
+}
+[data-testid="stChatInput"] textarea {
+    color: #000000 !important;
+    background-color: #ffffff !important;
+    font-size: 16px !important;
+}
+[data-testid="stChatInput"] textarea::placeholder { color: #888888 !important; }
+[data-testid="stChatInput"] button {
+    background-color: #0066ff !important;
+    color: white !important;
+    border-radius: 50% !important;
+    border: none !important;
+}
+
+/* 🎤 Audio Input */
+[data-testid="stAudioInput"] { background-color: transparent !important; }
+[data-testid="stAudioInput"] > div {
+    background-color: #111424 !important;
+    border: 1px solid #3b82f6 !important;
+    border-radius: 15px !important;
+    padding: 10px !important;
+}
+[data-testid="stAudioInput"] button {
+    background: linear-gradient(135deg, #8b5cf6, #3b82f6) !important;
+    color: white !important;
+    border-radius: 50% !important;
+    border: none !important;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.5) !important;
+}
+[data-testid="stAudioInput"] audio { width: 100% !important; border-radius: 20px !important; }
+
+/* File Uploader */
+[data-testid="stFileUploader"] {
+    background: rgba(15, 23, 42, 0.5) !important;
+    border: 2px dashed #3b82f6 !important;
+    border-radius: 20px !important;
+    padding: 20px !important;
+}
+
+/* Text Input */
+.stTextInput > div > div > input {
+    background: rgba(15, 23, 42, 0.8) !important;
+    border: 1px solid #3b82f6 !important;
+    border-radius: 15px !important;
+    color: #fff !important;
+    padding: 15px !important;
+}
+
+/* =========================================================
+   📱 MOBILE VIEW
+   ========================================================= */
+@media only screen and (max-width: 768px) {
+    [data-testid="column"] { 
+        width: 100% !important; 
+        margin-bottom: 8px !important; 
+    }
+    [data-testid="stChatInput"] { 
+        width: 95% !important; 
+        bottom: 50px !important; 
+    }
+    [data-testid="stSidebar"] { 
+        min-width: 260px !important; 
+    }
+
+    .status-card {
+        padding: 12px 15px !important;
+        gap: 8px !important;
+        border-radius: 14px !important;
+    }
+    .status-left { gap: 8px !important; }
+    .status-dot {
+        height: 12px !important;
+        width: 12px !important;
+    }
+    .status-text { gap: 2px !important; }
+    .status-title {
+        font-size: 12px !important;
+        letter-spacing: 0.5px !important;
+    }
+    .status-subtitle { font-size: 9px !important; }
+    .status-label {
+        font-size: 8px !important;
+        margin-bottom: 2px !important;
+    }
+    .status-model { font-size: 9px !important; }
+}
+🔄 அடுத்து செய்ய வேண்டியவை:
+மேலே உள்ள 6 ஃபைல்களைச் சரியான ஃபோல்டர்களில் பேஸ்ட் செய்யவும்.
+
+app.py மற்றும் requirements.txt ஆகியவற்றை முந்தைய பதிலில் கொடுத்தபடி மாற்றவும்.
+
+GitHub-ல் Commit செய்து, Streamlit Cloud-ல் Reboot செய்யவும்.
+
+இப்போது முழு திட்டமும் சரியாக வேலை செய்யும்! 🚀
